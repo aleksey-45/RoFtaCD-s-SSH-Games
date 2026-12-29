@@ -1,0 +1,12 @@
+# build artifacts
+play
+play.exe
+*.exe
+*.o
+*.out
+
+# runtime data
+room*/
+room_list.data
+room_list.txt
+*.data
